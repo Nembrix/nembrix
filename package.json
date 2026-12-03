@@ -45,10 +45,10 @@
     "dompurify": "^3.4.18"
   },
   "devDependencies": {
-    "@commitlint/cli": "^21.2.3",
+    "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.2.4",
     "husky": "^9.1.7",
     "tsx": "^4.23.15",
-    "turbo": "^2.11.7"
+    "turbo": "^2.11.13"
   }
 }
